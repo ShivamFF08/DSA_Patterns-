@@ -17,7 +17,7 @@ int main(){
     int ans=0;
     for(int i=0;i<n;i++){
         if(hash[i]>maxfreq){
-            maxfreq=hash[i];
+            maxfreq=hash[i];   //maxfreq mein to value ja rahi number of occurence ki na ki index value so we used ans to store it 
            ans=i;
         }
     }
