@@ -1,4 +1,4 @@
-#include <bits/stdc++.h>
+#include <iostream>
 using namespace std;
 int main() {
     int t;
@@ -15,18 +15,16 @@ int main() {
 
         if (k == 1) {
             int m = 0;
-            bool sorted = true;
 
             for (int j = 1; j < n; j++) {
                 if (a[m] > a[j]) {
-                    sorted = false;
                     break;
                 } else {
                     m++;
                 }
             }
 
-            if (sorted) {
+            if (m == n - 1) {
                 cout << "YES"<<endl;
             } else {
                 cout << "NO"<<endl;
@@ -37,5 +35,5 @@ int main() {
         }
     }
 
-    return 0;
+    
 }
